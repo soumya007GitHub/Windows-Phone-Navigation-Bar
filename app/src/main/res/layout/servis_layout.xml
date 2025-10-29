@@ -2,8 +2,12 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@android:color/black"
-    android:orientation="horizontal">
+    android:background="@color/navbar_background_light"
+    android:orientation="horizontal"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp">
 
     <ImageButton
         android:id="@+id/recent"
@@ -13,7 +17,8 @@
         android:background="@android:color/transparent"
         android:contentDescription="@string/str4"
         android:scaleType="fitCenter"
-        android:src="@mipmap/ic_recent" />
+        android:src="@drawable/ic_recent"
+        android:padding="6dp" />
 
     <ImageButton
         android:id="@+id/home"
@@ -23,7 +28,8 @@
         android:background="@android:color/transparent"
         android:contentDescription="@string/str5"
         android:scaleType="fitCenter"
-        android:src="@mipmap/ic_home" />
+        android:src="@drawable/ic_home"
+        android:padding="6dp" />
 
     <ImageButton
         android:id="@+id/back"
@@ -33,5 +39,6 @@
         android:background="@android:color/transparent"
         android:contentDescription="@string/str6"
         android:scaleType="fitCenter"
-        android:src="@mipmap/ic_back" />
+        android:src="@drawable/ic_back"
+        android:padding="6dp" />
 </LinearLayout>

@@ -3,4 +3,10 @@
     <color name="colorPrimary">#3F51B5</color>
     <color name="colorPrimaryDark">#303F9F</color>
     <color name="colorAccent">#FF4081</color>
+    
+    <!-- Dynamic theming colors -->
+    <color name="navbar_background_light">#FFFFFF</color>
+    <color name="navbar_background_dark">#000000</color>
+    <color name="icon_color_light">#000000</color>
+    <color name="icon_color_dark">#FFFFFF</color>
 </resources>

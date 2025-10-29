@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_yuvarlak.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_yuvarlak.png"
+    },
+    {
+        "merged": "com.dogusumit.ortatus.app-merged_res-29:/drawable_ic_back.xml.flat",
+        "source": "com.dogusumit.ortatus.app-main-30:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_back.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_back.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_back.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_back.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_back.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_back.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_home.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_kare.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_kare.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_kare.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_kare.png"
+    },
+    {
+        "merged": "com.dogusumit.ortatus.app-merged_res-29:/drawable_ic_home.xml.flat",
+        "source": "com.dogusumit.ortatus.app-main-30:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_kare.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_kare.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\xml_accessibilityservice.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\xml\\accessibilityservice.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\menu_menu.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\menu\\menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_launcher_backup.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_launcher_backup.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_yuvarlak.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_yuvarlak.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\drawable_ic_recent.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\drawable\\ic_recent.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_recent.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_recent.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_recent.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_recent.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_ucgen.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_ucgen.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\layout_servis_layout.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\layout\\servis_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_ucgen.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_ucgen.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_home.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_ucgen.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_ucgen.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_yuvarlak.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_yuvarlak.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.dogusumit.ortatus.app-merged_res-29:/drawable_ic_recent.xml.flat",
+        "source": "com.dogusumit.ortatus.app-main-30:/drawable/ic_recent.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_back.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_back.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_ucgen.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_ucgen.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_home.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_back.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_back.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_recent.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_recent.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_ucgen.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_ucgen.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_yuvarlak.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_yuvarlak.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_kare.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_kare.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xxxhdpi_ic_recent.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xxxhdpi\\ic_recent.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_recent.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_recent.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-hdpi_ic_home.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-hdpi\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-xhdpi_ic_home.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-xhdpi\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_yuvarlak.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_yuvarlak.png"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-merged_res-29:\\mipmap-mdpi_ic_kare.png.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.10\\com.dogusumit.ortatus.app-main-30:\\mipmap-mdpi\\ic_kare.png"
+    }
+]

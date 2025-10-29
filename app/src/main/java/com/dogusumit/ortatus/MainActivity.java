@@ -8,7 +8,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
-import android.support.v7.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
 import android.text.TextUtils;
 import android.view.Menu;
 import android.view.MenuInflater;
@@ -36,6 +36,16 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        // Check and request overlay permission immediately
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            if (!Settings.canDrawOverlays(this)) {
+                toastla("This app needs overlay permission to show navigation bar. Please grant permission now.");
+                Intent intent = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                        Uri.parse("package:" + getPackageName()));
+                startActivity(intent);
+            }
+        }
 
         try {
             final Button btn1 = (Button) findViewById(R.id.buton1);
@@ -95,15 +105,10 @@ public class MainActivity extends AppCompatActivity {
                     editor.putBoolean("YeniIkon", isChecked).apply();
                     if (isAccessibilityEnabled() && izinleriKontrolEt())
                         servisGuncelle();
-                    if (isChecked) {
-                        ((ImageButton) findViewById(R.id.resim_back)).setImageResource(R.mipmap.ic_ucgen);
-                        ((ImageButton) findViewById(R.id.resim_home)).setImageResource(R.mipmap.ic_yuvarlak);
-                        ((ImageButton) findViewById(R.id.resim_recent)).setImageResource(R.mipmap.ic_kare);
-                    } else {
-                        ((ImageButton) findViewById(R.id.resim_back)).setImageResource(R.mipmap.ic_back);
-                        ((ImageButton) findViewById(R.id.resim_home)).setImageResource(R.mipmap.ic_home);
-                        ((ImageButton) findViewById(R.id.resim_recent)).setImageResource(R.mipmap.ic_recent);
-                    }
+                    // Always use custom vector drawables from XML files
+                    ((ImageButton) findViewById(R.id.resim_back)).setImageResource(R.drawable.ic_back);
+                    ((ImageButton) findViewById(R.id.resim_home)).setImageResource(R.drawable.ic_home);
+                    ((ImageButton) findViewById(R.id.resim_recent)).setImageResource(R.drawable.ic_recent);
                 }
             });
             if (yeniIkon)
@@ -239,17 +244,30 @@ public class MainActivity extends AppCompatActivity {
     }
 
     @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        switch (item.getItemId()) {
-            case R.id.oyla:
-                uygulamayiOyla();
-                return true;
-            case R.id.market:
-                marketiAc();
-                return true;
-            default:
-                return super.onOptionsItemSelected(item);
+    protected void onResume() {
+        super.onResume();
+        // Check if overlay permission was granted when user returns from settings
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            if (Settings.canDrawOverlays(this)) {
+                toastla("Overlay permission granted! Navigation bar should work now.");
+                if (isAccessibilityEnabled()) {
+                    servisGuncelle();
+                }
+            }
         }
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        int id = item.getItemId();
+        if (id == R.id.oyla) {
+            uygulamayiOyla();
+            return true;
+        } else if (id == R.id.market) {
+            marketiAc();
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 
     void toastla(String s) {
@@ -298,6 +316,7 @@ public class MainActivity extends AppCompatActivity {
         try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
                 if (!Settings.canDrawOverlays(this)) {
+                    toastla("Overlay permission required! Please grant permission and try again.");
                     Intent intent = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
                             Uri.parse("package:" + getPackageName()));
                     startActivity(intent);
@@ -308,7 +327,7 @@ public class MainActivity extends AppCompatActivity {
             else
                 return true;
         } catch (Exception e) {
-            toastla(e.getLocalizedMessage());
+            toastla("Permission error: " + e.getLocalizedMessage());
             return false;
         }
     }

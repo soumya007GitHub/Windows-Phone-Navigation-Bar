@@ -132,7 +132,7 @@
                 android:background="@android:color/transparent"
                 android:contentDescription="@string/str4"
                 android:scaleType="fitCenter"
-                android:src="@mipmap/ic_recent" />
+                android:src="@drawable/ic_recent" />
 
             <ImageButton
                 android:id="@+id/resim_home"
@@ -142,7 +142,7 @@
                 android:background="@android:color/transparent"
                 android:contentDescription="@string/str5"
                 android:scaleType="fitCenter"
-                android:src="@mipmap/ic_home" />
+                android:src="@drawable/ic_home" />
 
             <ImageButton
                 android:id="@+id/resim_back"
@@ -152,7 +152,7 @@
                 android:background="@android:color/transparent"
                 android:contentDescription="@string/str6"
                 android:scaleType="fitCenter"
-                android:src="@mipmap/ic_back" />
+                android:src="@drawable/ic_back" />
         </LinearLayout>
 
         <TextView

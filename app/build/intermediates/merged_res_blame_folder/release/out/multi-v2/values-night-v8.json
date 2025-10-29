@@ -1,0 +1,43 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.dogusumit.ortatus.app-mergeReleaseResources-27:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "E:\\SoftKeys-HomeBackButton\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "57,109",
+                        "endColumns": "50,57",
+                        "endOffsets": "103,162"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,106",
+                        "endColumns": "50,57",
+                        "endOffsets": "101,159"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\HP\\.gradle\\caches\\8.10\\transforms\\34ef75251674c1170f5c1b844e02afd0\\transformed\\appcompat-1.6.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7,8,9,10,11",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "164,234,318,402,498,600,702,796",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "229,313,397,493,595,697,791,880"
+                    }
+                }
+            ]
+        }
+    ]
+}

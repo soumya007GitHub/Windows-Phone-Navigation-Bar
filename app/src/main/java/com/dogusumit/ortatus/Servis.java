@@ -8,7 +8,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.PixelFormat;
-import android.support.v7.app.NotificationCompat;
+import androidx.core.app.NotificationCompat;
 import android.util.Log;
 import android.view.Gravity;
 import android.view.LayoutInflater;
@@ -32,6 +32,7 @@ public class Servis extends AccessibilityService {
     boolean isAdded = false;
     SharedPreferences settings;
     private final static int ATOMIC_ID = new AtomicInteger(0).incrementAndGet();
+    private boolean lastThemeWasDark = false;
 
     @Override
     public int onStartCommand(Intent intent,int flags, int startId) {
@@ -53,6 +54,9 @@ public class Servis extends AccessibilityService {
             linearLayout = (LinearLayout) inflater.inflate(R.layout.servis_layout, null);
             isEnabled = true;
             settings = getApplicationContext().getSharedPreferences("com.dogusumit.ortatus", 0);
+            
+            // Initialize theme state
+            lastThemeWasDark = ThemeUtils.isDarkTheme(getApplicationContext());
 
             back = (ImageButton) linearLayout.findViewById(R.id.back);
             home = (ImageButton) linearLayout.findViewById(R.id.home);
@@ -106,6 +110,22 @@ public class Servis extends AccessibilityService {
     void toastla(String s) {
         Toast.makeText(getApplicationContext(), s, Toast.LENGTH_SHORT).show();
     }
+    
+    private boolean hasThemeChanged() {
+        boolean currentThemeIsDark = ThemeUtils.isDarkTheme(getApplicationContext());
+        if (currentThemeIsDark != lastThemeWasDark) {
+            lastThemeWasDark = currentThemeIsDark;
+            return true;
+        }
+        return false;
+    }
+    
+    private void updateThemeIfNeeded() {
+        if (hasThemeChanged() && isAdded) {
+            // Theme has changed, update the navbar
+            ThemeUtils.applyThemeToView(linearLayout, getApplicationContext());
+        }
+    }
 
     void konumAyarla() {
         try {
@@ -120,15 +140,10 @@ public class Servis extends AccessibilityService {
             boolean geriTusu = settings.getBoolean("GeriTusu", false);
             boolean yeniIkon = settings.getBoolean("YeniIkon", false);
 
-            if (yeniIkon) {
-                back.setImageResource(R.mipmap.ic_ucgen);
-                home.setImageResource(R.mipmap.ic_yuvarlak);
-                recent.setImageResource(R.mipmap.ic_kare);
-            } else {
-                back.setImageResource(R.mipmap.ic_back);
-                home.setImageResource(R.mipmap.ic_home);
-                recent.setImageResource(R.mipmap.ic_recent);
-            }
+            // Use custom vector drawables from XML files
+            back.setImageResource(R.drawable.ic_back);
+            home.setImageResource(R.drawable.ic_home);
+            recent.setImageResource(R.drawable.ic_recent);
 
             ImageButton sol,sag;
             if (geriTusu) {
@@ -207,7 +222,8 @@ public class Servis extends AccessibilityService {
                 case 0:
                     params = new WindowManager.LayoutParams(
                             WindowManager.LayoutParams.MATCH_PARENT, boyut,
-                            WindowManager.LayoutParams.TYPE_PHONE,
+                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O ? 
+                                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE,
                             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                             PixelFormat.TRANSLUCENT);
                     params.gravity = Gravity.BOTTOM;
@@ -216,7 +232,8 @@ public class Servis extends AccessibilityService {
                 case 1:
                     params = new WindowManager.LayoutParams(
                             boyut, WindowManager.LayoutParams.MATCH_PARENT,
-                            WindowManager.LayoutParams.TYPE_PHONE,
+                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O ? 
+                                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE,
                             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                             PixelFormat.TRANSLUCENT);
                     params.gravity = Gravity.END;
@@ -225,7 +242,8 @@ public class Servis extends AccessibilityService {
                 case 2:
                     params = new WindowManager.LayoutParams(
                             boyut, WindowManager.LayoutParams.MATCH_PARENT,
-                            WindowManager.LayoutParams.TYPE_PHONE,
+                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O ? 
+                                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE,
                             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                             PixelFormat.TRANSLUCENT);
                     params.gravity = Gravity.START;
@@ -234,7 +252,8 @@ public class Servis extends AccessibilityService {
                 case 3:
                     params = new WindowManager.LayoutParams(
                             WindowManager.LayoutParams.MATCH_PARENT, boyut,
-                            WindowManager.LayoutParams.TYPE_PHONE,
+                            android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O ? 
+                                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE,
                             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                             PixelFormat.TRANSLUCENT);
                     params.gravity = Gravity.TOP;
@@ -242,10 +261,37 @@ public class Servis extends AccessibilityService {
                     break;
             }
 
+            // Apply dynamic theming
+            ThemeUtils.applyThemeToView(linearLayout, getApplicationContext());
+            
             linearLayout.getBackground().setAlpha(255-seffaflik);
+            
+            // Check if we have overlay permission before adding view
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.M) {
+                if (!android.provider.Settings.canDrawOverlays(getApplicationContext())) {
+                    toastla("Overlay permission not granted! Please enable it in settings.");
+                    return;
+                }
+            }
+            
+            // Additional check using AppOpsManager for more reliable permission checking
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.M) {
+                android.app.AppOpsManager appOpsManager = (android.app.AppOpsManager) getSystemService(android.content.Context.APP_OPS_SERVICE);
+                int mode = appOpsManager.checkOpNoThrow(android.app.AppOpsManager.OPSTR_SYSTEM_ALERT_WINDOW, 
+                    android.os.Process.myUid(), getPackageName());
+                if (mode != android.app.AppOpsManager.MODE_ALLOWED) {
+                    toastla("Overlay permission denied! Please enable 'Display over other apps' permission.");
+                    return;
+                }
+            }
+            
             windowManager.addView(linearLayout, params);
             isAdded = true;
-        } catch (Exception e) { toastla(e.getMessage()); }
+            toastla("Navigation bar added successfully!");
+        } catch (Exception e) { 
+            toastla("Error adding navigation bar: " + e.getMessage());
+            Log.e("Servis", "Error in konumAyarla", e);
+        }
     }
 
     void gizle() {
@@ -258,7 +304,7 @@ public class Servis extends AccessibilityService {
             PendingIntent pendingIntent = PendingIntent.getService(this, 0,
                     notificationIntent, PendingIntent.FLAG_UPDATE_CURRENT);
             Notification notification = new NotificationCompat.Builder(this)
-                    .setSmallIcon(R.mipmap.ic_launcher)
+                    .setSmallIcon(R.drawable.ic_launcher)
                     .setContentTitle(getString(R.string.app_name))
                     .setContentText(getString(R.string.str14))
                     .setContentIntent(pendingIntent).build();
@@ -272,7 +318,10 @@ public class Servis extends AccessibilityService {
     }
 
     @Override
-    public void onAccessibilityEvent(AccessibilityEvent event) {  }
+    public void onAccessibilityEvent(AccessibilityEvent event) {
+        // Check for theme changes periodically
+        updateThemeIfNeeded();
+    }
     @Override
     public void onInterrupt() {
         try {

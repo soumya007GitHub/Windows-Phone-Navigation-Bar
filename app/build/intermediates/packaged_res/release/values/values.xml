@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="spiner_icin">
+        <item>Bottom</item>
+        <item>Right</item>
+        <item>Left</item>
+        <item>Top</item>
+    </string-array>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="icon_color_dark">#FFFFFF</color>
+    <color name="icon_color_light">#000000</color>
+    <color name="navbar_background_dark">#000000</color>
+    <color name="navbar_background_light">#FFFFFF</color>
+    <string name="aciklama">I would not want to bring you here, but i dont have authority to change settings :(</string>
+    <string name="app_name">Soft Keys - Home Back Button</string>
+    <string name="banner_ad_unit_id">ca-app-pub-4322301902835072/3843570541</string>
+    <string name="default_web_client_id" translatable="false">842250016601-fga6ucvovu23dhehnjibrfkrogd01b73.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://fir-projem.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">842250016601</string>
+    <string name="google_api_key" translatable="false">AIzaSyBG8WlV78S8piEzxNQO4LefDWyNK80pktk</string>
+    <string name="google_app_id" translatable="false">1:842250016601:android:675863dcdce26880</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBG8WlV78S8piEzxNQO4LefDWyNK80pktk</string>
+    <string name="google_storage_bucket" translatable="false">fir-projem.appspot.com</string>
+    <string name="market">My Other Apps</string>
+    <string name="oyla">Rate App</string>
+    <string name="play_store_id">dogusumit</string>
+    <string name="project_id" translatable="false">fir-projem</string>
+    <string name="str1">Settings - Accessibility</string>
+    <string name="str10">Transparency : </string>
+    <string name="str11">Long Press : </string>
+    <string name="str12">Change Location</string>
+    <string name="str13">Hide</string>
+    <string name="str14">Touch to show keys</string>
+    <string name="str2">New Icons</string>
+    <string name="str3">After set location and size, \"Settings - Accessibility - Soft Keys - Home Back Button\" service should be on!</string>
+    <string name="str4">Recents</string>
+    <string name="str5">Home</string>
+    <string name="str6">Back</string>
+    <string name="str7">Back Button on the left</string>
+    <string name="str8">Navigation Bar Location : </string>
+    <string name="str9">Size : </string>
+    <style name="AppTheme" parent="Theme.AppCompat">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>
